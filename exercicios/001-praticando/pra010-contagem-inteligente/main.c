@@ -18,7 +18,24 @@ int main() {
     printf("=====  C O N T A N D O  =====\n");
     printf("=============================\n");
 
-    
+    if (inicio < fim) {
+
+        while (inicio <= fim) {
+
+            printf("%.0f ", inicio);
+            inicio++;
+        }
+    }
+    else if (inicio > fim) {
+
+        while (inicio >= fim) {
+
+            printf("%.0f ", inicio);
+            inicio--;
+        }
+    }
+
+    printf("\n=============================\n");
 
     return 0;
 }
