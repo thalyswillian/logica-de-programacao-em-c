@@ -10,15 +10,15 @@ int main () {
         case 1:
             printf("Domingo");
             break;
-        
+
         case 2:
             printf("Segunda-feira");
             break;
-        
+
         case 3:
             printf("Terça-feira");
             break;
-        
+
         case 4:
             printf("Quarta-feira");
             break;
@@ -36,7 +36,7 @@ int main () {
             break;
 
         default:
-            printf("Opção invalida");
+            printf("Opção inválida");
 
     }
 

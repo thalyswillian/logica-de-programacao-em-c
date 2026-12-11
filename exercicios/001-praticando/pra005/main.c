@@ -16,7 +16,7 @@ int main (){
         scanf("%d", &numero);
     }
 
-    printf("Quantidades de números positivos: %d", quantidade);
+    printf("Quantidade de números positivos: %d", quantidade);
 
     return 0;
 }

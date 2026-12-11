@@ -4,7 +4,7 @@ int main(){
 
     char sinal;
 
-    printf("Digite a cor do semaforo (V, A ou R): ");
+    printf("Digite a cor do semáforo (V, A ou R): ");
     scanf(" %c", &sinal);
 
     switch(sinal){
@@ -24,7 +24,7 @@ int main(){
             break;
 
         default:
-            printf("Opção invalida.");
+            printf("Opção inválida.");
     }
     return 0;
 }

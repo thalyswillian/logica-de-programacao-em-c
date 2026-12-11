@@ -46,7 +46,7 @@ int main() {
             break;
 
         default:
-            printf("Opação inválida!");
+            printf("Opção inválida!");
             break;
 
     }

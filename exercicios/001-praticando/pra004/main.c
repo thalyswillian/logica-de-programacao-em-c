@@ -4,7 +4,7 @@ int main(){
 
     int numero, soma = 0;
 
-    printf("Digite um nùmero ou (0 para parar): ");
+    printf("Digite um número ou (0 para parar): ");
     scanf("%d", &numero);
 
     while(numero != 0){
@@ -16,7 +16,7 @@ int main(){
 
     }
 
-    printf("A soma total e: %d", soma);
+    printf("A soma total é: %d", soma);
 
     return 0;
 }

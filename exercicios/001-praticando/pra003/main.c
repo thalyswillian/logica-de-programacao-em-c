@@ -15,7 +15,7 @@ int main(){
     printf("Digite o número da opção: ");
     scanf(" %d", &opcao);
 
-    printf("Digite os números que vai ser calculados.\n");
+    printf("Digite os números que serão calculados.\n");
 
     printf("Primeiro número: ");
     scanf(" %f", &num1);
@@ -46,7 +46,7 @@ int main(){
             }
             break;
         default:
-            printf("opção invalida.");
+            printf("Opção inválida.");
     }
     
 

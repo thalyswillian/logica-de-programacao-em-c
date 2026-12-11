@@ -34,7 +34,7 @@ int main() {
                     printf("Estoque atual: %d peças\n", estoque);
                 }
                 else {
-                    printf("Quantidades invalidas!\n");
+                    printf("Quantidades inválidas!\n");
                 }
 
                 break;
@@ -44,7 +44,7 @@ int main() {
                 scanf("%d", &quantidade);
                 
                 if(quantidade <= 0) {
-                    printf("Quantidade invalida!\n");
+                    printf("Quantidade inválida!\n");
                 }
                 else if(quantidade > estoque) {
                     printf("Estoque insuficiente!\n");
@@ -64,7 +64,7 @@ int main() {
                 break;
 
             default:
-                printf("Opção invalida!\n");
+                printf("Opção inválida!\n");
                 break;
         }
 

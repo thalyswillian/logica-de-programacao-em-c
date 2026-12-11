@@ -2,7 +2,7 @@
 
 int main() {
 
-    float inicio, fim, conte;
+    float inicio, fim;
 
     printf("============================\n");
     printf("=== CONTAGEM INTELIGENTE ===\n");

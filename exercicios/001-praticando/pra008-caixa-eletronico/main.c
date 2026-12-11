@@ -9,7 +9,7 @@ int main() {
 
         printf("===== CAIXA ELETRÔNICO =====\n");
         printf("1 - Consultar saldo\n");
-        printf("2 - Depósitar\n");
+        printf("2 - Depositar\n");
         printf("3 - Sacar\n"); 
         printf("0 - Sair\n");
         printf("\n");
@@ -35,7 +35,7 @@ int main() {
                 
                 else
                 {
-                    printf("Valor de depósito invalido!\n");
+                    printf("Valor de depósito inválido!\n");
                 }
          
                 break;
@@ -64,7 +64,7 @@ int main() {
                 printf("Operação finalizada.\n");
                 break;
             default:
-                printf("opção invalida.\n");
+                printf("Opção inválida.\n");
                 break;
         }
     }
